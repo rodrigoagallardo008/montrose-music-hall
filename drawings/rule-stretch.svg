@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="504" height="258" viewBox="0 0 504 258">
+  <title>Stretch a three-cell diagonal into three horizontal panels</title>
+  <path d="M215 129L263 129" fill="none" stroke="#302e2b" stroke-width="2" />
+  <path d="M255 123l8 6-8 6" fill="none" stroke="#302e2b" stroke-width="2" />
+  <g id="three-cell-match" fill="#302e2b">
+    <rect x="82" y="101" width="20" height="20" />
+    <rect x="102" y="121" width="20" height="20" />
+    <rect x="122" y="141" width="20" height="20" />
+  </g>
+  <g fill="#984b37">
+    <rect x="302.00" y="117.00" width="51.67" height="9.84" />
+    <rect x="353.67" y="126.84" width="51.67" height="9.84" />
+    <rect x="405.33" y="136.68" width="51.67" height="9.84" />
+  </g>
+</svg>
